@@ -119,12 +119,15 @@
 
   /* check rows */
   .row{
-    position:relative;display:flex;gap:12px;align-items:flex-start;
-    padding:13px 14px;cursor:pointer;user-select:none;
+    display:grid;grid-template-columns:22px minmax(0,1fr) auto;
+    column-gap:12px;row-gap:6px;align-items:start;
+    padding:13px 14px;position:relative;cursor:pointer;
+    -webkit-user-select:none;user-select:none;
   }
   .row input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none;}
   .box{
-    flex:0 0 22px;width:22px;height:22px;margin-top:2px;border-radius:7px;
+    grid-column:1;grid-row:1;
+    width:22px;height:22px;margin-top:2px;border-radius:7px;
     border:2px solid var(--chk);display:grid;place-items:center;
     transition:background .15s ease,border-color .15s ease;
   }
@@ -132,7 +135,7 @@
   .row input:checked + .box{background:var(--accent);border-color:var(--accent);}
   .row input:checked + .box svg{opacity:1;}
   .row input:focus-visible + .box{outline:2px solid var(--accent);outline-offset:2px;}
-  .body{flex:1 1 auto;min-width:0;}
+  .body{grid-column:2;grid-row:1;min-width:0;}
   .title{display:block;font-size:15px;font-weight:500;letter-spacing:-.01em;line-height:1.45;word-break:keep-all;}
   .row input:checked ~ .body .title{color:var(--done);text-decoration:line-through;}
   .sub{display:block;margin:4px 0 0;font-size:12.5px;color:var(--muted);}
@@ -142,7 +145,8 @@
     padding:5px 9px;border-radius:8px;background:var(--accent-soft);color:var(--accent);
     font-size:12px;font-weight:600;text-decoration:none;
   }
-  .right{flex:0 0 auto;margin-left:8px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;padding-top:1px;}
+  .row > .chip{grid-column:2;grid-row:2;justify-self:start;margin-top:0;}
+  .right{grid-column:3;grid-row:1;margin-left:6px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;padding-top:1px;}
   .right .date-mini{font-size:10.5px;color:var(--muted);letter-spacing:.02em;}
 
   /* d-day badge */
@@ -177,12 +181,13 @@
   }
   .memo-form button:active{opacity:.85;}
   .del{
-    flex:0 0 auto;width:30px;height:30px;margin:0 8px 0 4px;border-radius:9px;
+    grid-column:3;grid-row:1;justify-self:end;
+    width:30px;height:30px;margin:0;border-radius:9px;
     border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;cursor:pointer;
   }
   .del:active{background:var(--card-2);}
   .memo-row{align-items:center;}
-  .memo-row .body{padding:13px 0;}
+  .memo-row .body{padding:0;}
 
   /* links */
   .links{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
@@ -381,10 +386,11 @@
 
   /* ---------- rows ---------- */
   function checkRow(opts) {
-    var row = el('label', 'row');
+    var row = el('div', 'row');
     var input = document.createElement('input');
     input.type = 'checkbox';
     input.checked = !!opts.checked;
+    if (opts.title) input.setAttribute('aria-label', opts.title);
     input.addEventListener('change', function () { opts.onChange(input.checked); });
 
     var box = el('span', 'box');
@@ -393,23 +399,35 @@
     var body = el('span', 'body');
     body.appendChild(el('span', 'title', opts.title));
     if (opts.sub) body.appendChild(el('span', 'sub', opts.sub));
+
+    row.appendChild(input);
+    row.appendChild(box);
+    row.appendChild(body);
+
     if (opts.link) {
       var a = el('a', 'chip', opts.linkLabel || '열기 ↗');
       a.href = opts.link;
       a.target = '_blank';
       a.rel = 'noreferrer noopener';
-      body.appendChild(a);
+      row.appendChild(a);
     }
-    row.appendChild(input);
-    row.appendChild(box);
-    row.appendChild(body);
     if (opts.right) {
       var r = el('span', 'right');
       (Array.isArray(opts.right) ? opts.right : [opts.right]).forEach(function (n) { if (n) r.appendChild(n); });
       row.appendChild(r);
     }
     if (opts.extra) row.appendChild(opts.extra);
+    row.addEventListener('click', rowTapHandler(input));
     return row;
+  }
+
+  function rowTapHandler(input) {
+    return function (ev) {
+      if (ev.target === input) return;
+      if (ev.target.closest && ev.target.closest('a, button')) return;
+      if (ev.target.nodeType !== 1) return;
+      input.click();
+    };
   }
 
   /* ---------- render ---------- */
@@ -545,10 +563,11 @@
     }
 
     memos.forEach(function (m) {
-      var row = el('label', 'row memo-row');
+      var row = el('div', 'row memo-row');
       var input = document.createElement('input');
       input.type = 'checkbox';
       input.checked = !!m.done;
+      input.setAttribute('aria-label', m.text || '');
       input.addEventListener('change', function () {
         var list = store.get('mymemos_v1', []);
         for (var i = 0; i < list.length; i++) {
@@ -575,6 +594,7 @@
       row.appendChild(box);
       row.appendChild(body);
       row.appendChild(delBtn);
+      row.addEventListener('click', rowTapHandler(input));
       wrap.appendChild(row);
     });
   }
