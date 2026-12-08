@@ -31,6 +31,8 @@
     --warn-bg:#fff4e5;
     --warn-text:#8a5300;
     --danger:#d93a3f;
+    --live-bg:#e7f6ee;
+    --live-text:#0f7a48;
     --shadow:0 1px 2px rgba(16,24,40,.04), 0 6px 18px rgba(16,24,40,.04);
   }
   @media (prefers-color-scheme: dark){
@@ -48,6 +50,8 @@
       --warn-bg:#2a2013;
       --warn-text:#f0b968;
       --danger:#ff6b70;
+      --live-bg:#11251a;
+      --live-text:#4fd196;
       --shadow:none;
     }
   }
@@ -189,6 +193,24 @@
   .memo-row{align-items:center;}
   .memo-row .body{padding:0;}
 
+  /* watchers */
+  .wrow{display:flex;align-items:center;gap:12px;padding:12px 14px;}
+  .wrow + .wrow{border-top:1px solid var(--line);}
+  .wbody{flex:1 1 auto;min-width:0;}
+  .wtitle{display:block;font-size:14.5px;font-weight:600;letter-spacing:-.01em;line-height:1.4;word-break:keep-all;}
+  .wsub{display:block;margin:3px 0 0;font-size:12.5px;color:var(--muted);}
+  .wbadge{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+    padding:4px 8px;border-radius:8px;white-space:nowrap;
+    background:var(--card-2);color:var(--muted);
+    font-size:11.5px;font-weight:700;letter-spacing:.01em;
+  }
+  .wbadge .dot{width:6px;height:6px;border-radius:50%;background:currentColor;flex:0 0 auto;}
+  .wbadge.live{background:var(--live-bg);color:var(--live-text);}
+  .wbadge.live .dot{animation:pulse 1.9s ease-in-out infinite;}
+  .wbadge.auto{background:var(--accent-soft);color:var(--accent);}
+  @keyframes pulse{50%{opacity:.3;}}
+
   /* links */
   .links{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
   .link{
@@ -261,6 +283,14 @@
       </form>
       <div id="memoList"></div>
     </div>
+  </section>
+
+  <section class="sec" id="watchSec">
+    <div class="sec-head">
+      <h2 class="sec-title">📡 상시 감시 · 자동화</h2>
+      <span class="sec-meta" id="watchMeta"></span>
+    </div>
+    <div class="card"><div id="watchList"></div></div>
   </section>
 
   <section class="sec" id="linkSec">
@@ -448,6 +478,7 @@
     renderReminders();
     renderMeals();
     renderMemos();
+    renderWatchers();
     renderLinks();
 
     document.getElementById('footer').textContent = d.updatedAt
@@ -597,6 +628,41 @@
       row.addEventListener('click', rowTapHandler(input));
       wrap.appendChild(row);
     });
+  }
+
+  function renderWatchers() {
+    var sec = document.getElementById('watchSec');
+    var wrap = document.getElementById('watchList');
+    wrap.textContent = '';
+    var list = (DATA && DATA.watchers) || [];
+    if (!Array.isArray(list) || !list.length) { sec.hidden = true; return; }
+    sec.hidden = false;
+
+    list.forEach(function (w) {
+      var row = el('div', 'wrow');
+      var body = el('div', 'wbody');
+      body.appendChild(el('span', 'wtitle', w.name || ''));
+      if (w.schedule) body.appendChild(el('span', 'wsub', w.schedule));
+      row.appendChild(body);
+
+      if (w.status) {
+        var tone = watchTone(w.status);
+        var badge = el('span', 'wbadge' + (tone ? ' ' + tone : ''));
+        badge.appendChild(el('span', 'dot'));
+        badge.appendChild(document.createTextNode(w.status));
+        row.appendChild(badge);
+      }
+      wrap.appendChild(row);
+    });
+
+    document.getElementById('watchMeta').textContent = list.length + '개 작동 중';
+  }
+
+  function watchTone(status) {
+    var s = String(status || '');
+    if (s.indexOf('감시') >= 0 || s.indexOf('대기') >= 0) return 'live';
+    if (s.indexOf('자동') >= 0 || s.indexOf('실행') >= 0) return 'auto';
+    return '';
   }
 
   function renderLinks() {

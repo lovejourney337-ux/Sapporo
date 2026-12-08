@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 07:15",
+  "updatedAt": "2026-12-09 07:35",
   "dateLabel": "12월 9일 수요일",
   "weather": "판교·수원 5~7°C · 종일 이슬비 (95%) · 우산 챙기기",
   "routineNote": "12월 둘째 주 수요일 — 수영장 휴관 (저녁 수영 없음)",
@@ -28,6 +28,16 @@
     { "id": "jozankei-gappa", "dueDate": "2026-12-13", "title": "조잔케이 갓파라이너 예약 마감 (17:00) · 밀리의서재 달달혜택 알림 (09:30)" },
     { "id": "dongtan-docs", "dueDate": "2026-12-19", "title": "동탄 매각·서류 확인 (10:00)" },
     { "id": "duty-miniapp", "dueDate": "2026-12-26", "title": "당직 스케줄 알림 미니앱 제작" }
+  ],
+  "watchers": [
+    { "id": "lush-fresh-sale", "name": "🧼 러쉬 프레쉬세일 공지 감시", "schedule": "매주 금 10:00", "status": "감시 중" },
+    { "id": "kospi-surge", "name": "📈 코스피 · 코스피200 급등 감시", "schedule": "평일 장중 10분마다", "status": "감시 중" },
+    { "id": "wonderful-plus", "name": "🥗 원더풀플러스 점심·저녁 신청", "schedule": "평일 06:00 (여행·공휴일 제외)", "status": "자동화" },
+    { "id": "bus-4500", "name": "🚌 퇴근 4500번 버스 도착 알림", "schedule": "평일 16:15", "status": "자동화" },
+    { "id": "shilla-dutyfree", "name": "🎁 신라면세점 출석 · 데일리 쿠폰", "schedule": "매일 03:30", "status": "자동화" },
+    { "id": "tradingview-bars", "name": "📊 트레이딩뷰 1분봉 심야 수집", "schedule": "매일 00:30", "status": "자동화" },
+    { "id": "sheet-taskbox", "name": "📋 구글 시트 작업함 자동 처리", "schedule": "매일 20:00", "status": "자동화" },
+    { "id": "morning-brief", "name": "☀️ 아침 브리핑 · 대시보드 갱신", "schedule": "매일 05:50", "status": "자동화" }
   ],
   "quickLinks": [
     { "label": "❄️ 삿포로 여행 웹앱", "url": "https://lovejourney337-ux.github.io/Sapporo/" },
