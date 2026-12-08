@@ -1,0 +1,37 @@
+{
+  "updatedAt": "2026-12-09 07:15",
+  "dateLabel": "12월 9일 수요일",
+  "weather": "판교·수원 5~7°C · 종일 이슬비 (95%) · 우산 챙기기",
+  "routineNote": "12월 둘째 주 수요일 — 수영장 휴관 (저녁 수영 없음)",
+  "meals": [
+    { "label": "점심", "text": "허브닭가슴살헬스팩 (예약완료 · 7시 이후 취소 가능)" },
+    { "label": "저녁", "text": "케이준치킨샐러드 (예약완료 · 7시 이후 취소 가능)" }
+  ],
+  "todayTasks": [
+    {
+      "id": "bible300",
+      "title": "성경 300일 통독 — Day 19 · 창세기 31~34장 (4장)",
+      "meta": "진도 6.0% · 18일 연속",
+      "link": "https://app.notion.com/p/Day-19-31-34-4-41b0c88c317d81c3b3b3e6fa64f249e4",
+      "linkLabel": "노션 기록 열기"
+    },
+    {
+      "id": "luke24",
+      "title": "누가복음 24일 챌린지 — 9장 · 제자들의 길",
+      "meta": "24일 챌린지 9일차"
+    }
+  ],
+  "reminders": [
+    { "id": "airline-meal", "dueDate": "2026-12-10", "title": "파라타항공 기내식 유료 주문 마감 (10:05까지)" },
+    { "id": "shilla-dutyfree", "dueDate": "2026-12-11", "title": "신라면세점 출국 주문 마감 (18:10까지)" },
+    { "id": "sapporo-departure", "dueDate": "2026-12-12", "title": "삿포로 출국 (WE531 10:05) · 8877 공항버스 05:53 예매 확인" },
+    { "id": "jozankei-gappa", "dueDate": "2026-12-13", "title": "조잔케이 갓파라이너 예약 마감 (17:00) · 밀리의서재 달달혜택 알림 (09:30)" },
+    { "id": "dongtan-docs", "dueDate": "2026-12-19", "title": "동탄 매각·서류 확인 (10:00)" },
+    { "id": "duty-miniapp", "dueDate": "2026-12-26", "title": "당직 스케줄 알림 미니앱 제작" }
+  ],
+  "quickLinks": [
+    { "label": "❄️ 삿포로 여행 웹앱", "url": "https://lovejourney337-ux.github.io/Sapporo/" },
+    { "label": "📖 노션 성경", "url": "https://app.notion.com/p/Day-19-31-34-4-41b0c88c317d81c3b3b3e6fa64f249e4" },
+    { "label": "✈️ 비짓 재팬 웹", "url": "https://services.digital.go.jp/ko/visit-japan-web/" }
+  ]
+}
