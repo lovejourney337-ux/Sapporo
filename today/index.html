@@ -114,9 +114,8 @@
   .item + .item{border-top:1px solid var(--line);}
 
   /* progress */
-  .bar{height:6px;border-radius:999px;background:var(--line);overflow:hidden;margin:0 14px 13px;}
-  .bar > i{display:block;height:100%;width:0;border-radius:999px;background:var(--accent);transition:width .25s ease;}
-  .bar-wrap{padding-top:13px;}
+  .bar{height:4px;background:var(--line);overflow:hidden;}
+  .bar > i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s ease;}
 
   /* check rows */
   .row{
@@ -143,7 +142,8 @@
     padding:5px 9px;border-radius:8px;background:var(--accent-soft);color:var(--accent);
     font-size:12px;font-weight:600;text-decoration:none;
   }
-  .right{flex:0 0 auto;margin-left:6px;margin-top:1px;}
+  .right{flex:0 0 auto;margin-left:8px;display:flex;flex-direction:column;align-items:flex-end;gap:3px;padding-top:1px;}
+  .right .date-mini{font-size:10.5px;color:var(--muted);letter-spacing:.02em;}
 
   /* d-day badge */
   .badge{
@@ -225,7 +225,7 @@
       <span class="sec-meta" id="taskMeta"></span>
     </div>
     <div class="card" id="taskCard">
-      <div class="bar-wrap"><div class="bar"><i id="taskBar"></i></div></div>
+      <div class="bar"><i id="taskBar"></i></div>
       <div id="taskList"></div>
       <div class="done-note" id="taskDone" hidden>오늘 몫 다 했어요 🎉</div>
     </div>
@@ -405,7 +405,7 @@
     row.appendChild(body);
     if (opts.right) {
       var r = el('span', 'right');
-      r.appendChild(opts.right);
+      (Array.isArray(opts.right) ? opts.right : [opts.right]).forEach(function (n) { if (n) r.appendChild(n); });
       row.appendChild(r);
     }
     if (opts.extra) row.appendChild(opts.extra);
@@ -491,13 +491,11 @@
       if (checked && hideDone) return;
       shown++;
 
-      var right = badgeFor(r.dueDate);
-      var subParts = [];
-      if (r.dueDate) subParts.push(shortDate(r.dueDate));
-      if (r.meta) subParts.push(r.meta);
+      var right = [badgeFor(r.dueDate)];
+      if (r.dueDate) right.push(el('span', 'date-mini', shortDate(r.dueDate)));
       var row = checkRow({
         title: r.title || '',
-        sub: subParts.join(' · '),
+        sub: r.meta || '',
         checked: checked,
         right: right,
         onChange: function (val) {
