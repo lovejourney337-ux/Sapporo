@@ -1,29 +1,30 @@
 {
-  "updatedAt": "2026-12-10 05:50",
-  "dateLabel": "12월 10일 목요일",
-  "weather": "판교·수원 3~6°C · 종일 비 (100%) · 우산 챙기기",
-  "routineNote": "목요일 — 수영 없는 날",
+  "updatedAt": "2026-12-11 05:50",
+  "dateLabel": "12월 11일 금요일",
+  "weather": "판교·수원 2~8°C · 약한 비 가능 (오후엔 흐림) · 수원 미세먼지 좋음",
+  "routineNote": "금요일 — 저녁 수영 · 내일 새벽 05:53 공항버스",
   "meals": [
-    { "label": "점심", "text": "06:00 자동 신청 예정 (헬스팩 기준)" },
-    { "label": "저녁", "text": "06:00 자동 신청 예정 (샐러드)" }
+    { "label": "점심", "text": "오늘은 자동 신청 없음 (장교동 상담)" },
+    { "label": "저녁", "text": "오늘은 자동 신청 없음 (12/18 재개)" }
   ],
   "todayTasks": [
     {
       "id": "bible300",
-      "title": "성경 300일 통독 — Day 20 · 창세기 35~38장 (4장)",
-      "meta": "진도 6.0% · 18일 연속 (Day 19 기록 대기)",
-      "link": "https://app.notion.com/p/Day-20-35-38-4-41b0c88c317d812a9d78d600fc01d7bf",
+      "title": "성경 300일 통독 — Day 21 · 창세기 39~42장 (4장)",
+      "meta": "진도 6.0% · 18일 연속 (Day 19~20 기록 대기)",
+      "link": "https://app.notion.com/p/Day-21-39-42-4-41b0c88c317d8110b453febf29d1d2ee",
       "linkLabel": "노션 기록 열기"
     },
     {
       "id": "luke24",
-      "title": "누가복음 24일 챌린지 — 10장 · 이웃 사랑의 가르침",
-      "meta": "24일 챌린지 10일차"
+      "title": "누가복음 24일 챌린지 — 11장 · 기도와 참된 복",
+      "meta": "24일 챌린지 11일차"
     }
   ],
   "reminders": [
+    { "id": "shilla-dutyfree", "dueDate": "2026-12-11", "title": "신라면세점 출국 주문 마감 (18:10까지)", "meta": "장바구니 1건" },
     { "id": "visit-japan-web", "dueDate": "2026-12-11", "title": "비짓 재팬 웹 등록 확인 (출국 전)" },
-    { "id": "shilla-dutyfree", "dueDate": "2026-12-11", "title": "신라면세점 출국 주문 마감 (18:10까지)" },
+    { "id": "esim-find", "dueDate": "2026-12-12", "title": "도시락 eSIM 메일 찾아 설치 (출국 전)" },
     { "id": "sapporo-departure", "dueDate": "2026-12-12", "title": "삿포로 출국 (WE531 10:05) · 8877 공항버스 05:53 예매 완료" },
     { "id": "jozankei-gappa", "dueDate": "2026-12-13", "title": "조잔케이 갓파라이너 예약 마감 (17:00) · 밀리의서재 달달혜택 알림 (09:30)" },
     { "id": "dongtan-docs", "dueDate": "2026-12-19", "title": "동탄 매각·서류 확인 (10:00)" },
@@ -41,7 +42,7 @@
   ],
   "quickLinks": [
     { "label": "❄️ 삿포로 여행 웹앱", "url": "https://lovejourney337-ux.github.io/Sapporo/" },
-    { "label": "📖 노션 성경", "url": "https://app.notion.com/p/Day-20-35-38-4-41b0c88c317d812a9d78d600fc01d7bf" },
+    { "label": "📖 노션 성경", "url": "https://app.notion.com/p/Day-21-39-42-4-41b0c88c317d8110b453febf29d1d2ee" },
     { "label": "✈️ 비짓 재팬 웹", "url": "https://services.digital.go.jp/ko/visit-japan-web/" }
   ]
 }
