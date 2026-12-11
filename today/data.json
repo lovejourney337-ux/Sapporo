@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 05:50",
+  "updatedAt": "2026-12-11 11:20",
   "dateLabel": "12월 11일 금요일",
   "weather": "판교·수원 2~8°C · 약한 비 가능 (오후엔 흐림) · 수원 미세먼지 좋음",
   "routineNote": "금요일 — 저녁 수영 · 내일 새벽 05:53 공항버스",
@@ -25,7 +25,7 @@
     { "id": "shilla-dutyfree", "dueDate": "2026-12-11", "title": "신라면세점 출국 주문 마감 (18:10까지)", "meta": "장바구니 1건" },
     { "id": "visit-japan-web", "dueDate": "2026-12-11", "title": "비짓 재팬 웹 등록 확인 (출국 전)" },
     { "id": "esim-find", "dueDate": "2026-12-12", "title": "도시락 eSIM 메일 찾아 설치 (출국 전)" },
-    { "id": "sapporo-departure", "dueDate": "2026-12-12", "title": "삿포로 출국 (WE531 10:05) · 8877 공항버스 05:53 예매 완료" },
+    { "id": "sapporo-departure", "dueDate": "2026-12-12", "title": "삿포로 출국 (YP751 09:40 · 인천 T1) · 8877 공항버스 05:53 예매 완료", "meta": "예약 D8H1VT · 이코노미 라이트 (위탁 15kg·기내 10kg)" },
     { "id": "jozankei-gappa", "dueDate": "2026-12-13", "title": "조잔케이 갓파라이너 예약 마감 (17:00) · 밀리의서재 달달혜택 알림 (09:30)" },
     { "id": "dongtan-docs", "dueDate": "2026-12-19", "title": "동탄 매각·서류 확인 (10:00)" },
     { "id": "duty-miniapp", "dueDate": "2026-12-26", "title": "당직 스케줄 알림 미니앱 제작" }
