@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12 06:40",
-  "dateLabel": "12월 12일 토요일",
-  "weather": "판교·수원 -1~6°C · 구름 조금 (미세먼지 좋음~보통) · 삿포로 -6~0°C 눈",
-  "routineNote": "토요일 — 삿포로 출국 (8877 공항버스 05:53 · YP751 09:40 인천 T1)",
+  "updatedAt": "2026-12-13 05:53",
+  "dateLabel": "12월 13일 일요일",
+  "weather": "판교 1~7°C · 수원 2~8°C 흐림 (수원 좋음~보통) · 삿포로 -6~0°C 눈발 (대설·눈사태 주의보)",
+  "routineNote": "일요일 — 삿포로 2일차 (하나마루 miredo · 쇼핑 데이)",
   "meals": [
     {
       "label": "사내식당",
@@ -12,28 +12,27 @@
   "todayTasks": [
     {
       "id": "bible300",
-      "title": "성경 300일 통독 — Day 22 · 창세기 43~46장 (4장)",
-      "meta": "진도 7.3% · 22일 연속 (누적 88/1,189장)",
-      "link": "https://app.notion.com/p/Day-22-43-46-4-41b0c88c317d81e0afe2feabb5bef478",
-      "linkLabel": "노션 기록 열기"
+      "title": "성경 300일 통독 — 일요일 휴무 (다음: Day 23 · 창세기 47~50장)",
+      "meta": "진도 7.3% · 22일 연속 완료 (어제 Day 22 완독 · 큐티 미기록)",
+      "link": "https://www.notion.so/41b0c88c317d801896e4fc2fcb9960e4",
+      "linkLabel": "노션 성경 열기"
     },
     {
       "id": "luke24",
-      "title": "누가복음 24일 챌린지 — 12장 · 염려보다 하나님 나라",
-      "meta": "24일 챌린지 12일차 · 12장까지 읽음"
+      "title": "누가복음 24일 챌린지 — 13장 · 회개와 하나님 나라",
+      "meta": "24일 챌린지 13일차 (12/1~12/24 매일 1장)"
     }
   ],
   "reminders": [
     {
-      "id": "sapporo-departure",
-      "dueDate": "2026-12-12",
-      "title": "삿포로 출국 (YP751 09:40 · 인천 T1) · 파타고니아 19시 마감",
-      "meta": "이코노미 라이트 (위탁 15kg·기내 10kg) · 신라면세 인도 수령"
+      "id": "millie-daldal",
+      "dueDate": "2026-12-13",
+      "title": "밀리의서재 KT 달달혜택 만료·쿠폰 알림 (09:30)"
     },
     {
-      "id": "jozankei-gappa",
-      "dueDate": "2026-12-13",
-      "title": "조잔케이 갓파라이너 예약 마감 (17:00) · 밀리의서재 달달혜택 알림 (09:30)"
+      "id": "sapporo-return",
+      "dueDate": "2026-12-17",
+      "title": "삿포로 귀국편 (YP752 13:45 신치토세 → 17:15 인천)"
     },
     {
       "id": "dongtan-docs",
@@ -114,7 +113,7 @@
     },
     {
       "label": "📖 노션 성경",
-      "url": "https://app.notion.com/p/Day-22-43-46-4-41b0c88c317d81e0afe2feabb5bef478"
+      "url": "https://www.notion.so/41b0c88c317d801896e4fc2fcb9960e4"
     },
     {
       "label": "✈️ 비짓 재팬 웹",
