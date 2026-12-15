@@ -1,40 +1,43 @@
 {
-  "updatedAt": "2026-12-15 05:50",
-  "dateLabel": "12월 15일 화요일",
-  "weather": "삿포로 -12~-3°C 아침 눈 → 오후 맑음 · 오타루 -4~0°C 오전 이후 비·눈 0% · 수원 3~8°C · 판교 2~7°C",
-  "routineNote": "화요일 — 삿포로 4일차 (니조시장 아침 → 09:33 기차 → 미나미오타루 → 오타루 → 17:00 귀환)",
+  "updatedAt": "2026-12-16 05:50",
+  "dateLabel": "12월 16일 수요일",
+  "weather": "삿포로 -9~2°C 맑음 · 호헤이쿄 -8~1°C 강수 0% · 수원 4~6°C 비 · 판교 4~5°C 비",
+  "routineNote": "수요일 — 삿포로 5일차 (09:00 쾌속 7H → 호헤이쿄 온천 → 14:15 갓파라이너 귀환)",
   "meals": [
-    {
-      "label": "사내식당",
-      "text": "삿포로 여행 기간 제외 (12/18 재개)"
-    }
+    { "label": "사내식당", "text": "삿포로 여행 기간 제외 (12/18 재개)" }
   ],
   "todayTasks": [
     {
       "id": "bible300",
-      "title": "성경 300일 통독 — Day 23 · 창세기 47~50장 (4장)",
-      "meta": "진도 7.3% · 22/300일 · 12/14분이 밀려 있어요",
+      "title": "성경 300일 통독 — Day 25 · 출애굽기 5~8장 (4장)",
+      "meta": "진도 7.3% · 22/300일 · Day 23·24가 밀려 있어요",
       "link": "https://www.notion.so/41b0c88c317d801896e4fc2fcb9960e4",
       "linkLabel": "노션 성경 열기"
     },
     {
       "id": "luke24",
-      "title": "누가복음 24일 챌린지 — 15장 · 잃은 양과 돌아온 아들",
-      "meta": "24일 챌린지 15일차 (12/1~12/24 매일 1장)"
+      "title": "누가복음 24일 챌린지 — 16장 · 청지기의 지혜",
+      "meta": "24일 챌린지 16일차 (12/1~12/24 매일 1장)"
     }
   ],
   "reminders": [
     {
-      "id": "otaru-train",
-      "dueDate": "2026-12-15",
-      "title": "오타루 17:00 → 삿포로 17:33 기차 (4호차 8C·8D)",
-      "meta": "개찰구에서 IC카드 태그 (기본운임 별도)"
+      "id": "kappa-liner",
+      "dueDate": "2026-12-16",
+      "title": "갓파라이너 14:15 호헤이쿄 → 삿포로역",
+      "meta": "온천 건물 앞 2번 표주 · QUICK TRIP에 Google 로그인해 티켓 표시"
+    },
+    {
+      "id": "gengen-shoyu",
+      "dueDate": "2026-12-17",
+      "title": "회간장(사시미 간장) 사기 — 출국 전",
+      "meta": "다이마루 B1F·돈키호테·이온 · 액체라 위탁 수하물로"
     },
     {
       "id": "sapporo-return",
       "dueDate": "2026-12-17",
       "title": "삿포로 귀국편 (YP752 13:45 신치토세 → 17:15 인천)",
-      "meta": "면세 9건 세관 확인도 이날"
+      "meta": "면세 9건 세관 확인 · 르타오 과자는 출국심사 후 3F"
     },
     {
       "id": "millie-resub",
@@ -60,73 +63,19 @@
     }
   ],
   "watchers": [
-    {
-      "id": "demaf-watch",
-      "name": "🧴 디마프 최저가 · 450ml 재입고 감시",
-      "schedule": "매일 10:00",
-      "status": "감시 중"
-    },
-    {
-      "id": "lush-fresh-sale",
-      "name": "🧼 러쉬 프레쉬세일 공지 감시",
-      "schedule": "매주 금 10:00",
-      "status": "감시 중"
-    },
-    {
-      "id": "kospi-surge",
-      "name": "📈 코스피 · 코스피200 급등 감시",
-      "schedule": "평일 장중 10분마다",
-      "status": "감시 중"
-    },
-    {
-      "id": "wonderful-plus",
-      "name": "🥗 원더풀플러스 점심·저녁 신청",
-      "schedule": "평일 06:00 (여행·공휴일 제외)",
-      "status": "자동화"
-    },
-    {
-      "id": "bus-4500",
-      "name": "🚌 퇴근 4500번 버스 도착 알림",
-      "schedule": "평일 16:15",
-      "status": "자동화"
-    },
-    {
-      "id": "shilla-dutyfree",
-      "name": "🎁 신라면세점 출석 · 데일리 쿠폰",
-      "schedule": "매일 03:30",
-      "status": "자동화"
-    },
-    {
-      "id": "tradingview-bars",
-      "name": "📊 트레이딩뷰 1분봉 심야 수집",
-      "schedule": "매일 00:30",
-      "status": "자동화"
-    },
-    {
-      "id": "sheet-taskbox",
-      "name": "📋 구글 시트 작업함 자동 처리",
-      "schedule": "매일 20:00",
-      "status": "자동화"
-    },
-    {
-      "id": "morning-brief",
-      "name": "☀️ 아침 브리핑 · 대시보드 갱신",
-      "schedule": "매일 05:50",
-      "status": "자동화"
-    }
+    { "id": "demaf-watch", "name": "🧴 디마프 최저가 · 450ml 재입고 감시", "schedule": "매일 10:00", "status": "감시 중" },
+    { "id": "lush-fresh-sale", "name": "🧼 러쉬 프레쉬세일 공지 감시", "schedule": "매주 금 10:00", "status": "감시 중" },
+    { "id": "kospi-surge", "name": "📈 코스피 · 코스피200 급등 감시", "schedule": "평일 장중 10분마다", "status": "감시 중" },
+    { "id": "wonderful-plus", "name": "🥗 원더풀플러스 점심·저녁 신청", "schedule": "평일 06:00 (여행·공휴일 제외)", "status": "자동화" },
+    { "id": "bus-4500", "name": "🚌 퇴근 4500번 버스 도착 알림", "schedule": "평일 16:15", "status": "자동화" },
+    { "id": "shilla-dutyfree", "name": "🎁 신라면세점 출석 · 데일리 쿠폰", "schedule": "매일 03:30", "status": "자동화" },
+    { "id": "tradingview-bars", "name": "📊 트레이딩뷰 1분봉 심야 수집", "schedule": "매일 00:30", "status": "자동화" },
+    { "id": "sheet-taskbox", "name": "📋 구글 시트 작업함 자동 처리", "schedule": "매일 20:00", "status": "자동화" },
+    { "id": "morning-brief", "name": "☀️ 아침 브리핑 · 대시보드 갱신", "schedule": "매일 05:50", "status": "자동화" }
   ],
   "quickLinks": [
-    {
-      "label": "❄️ 삿포로 여행 웹앱",
-      "url": "https://lovejourney337-ux.github.io/Sapporo/"
-    },
-    {
-      "label": "📖 노션 성경",
-      "url": "https://www.notion.so/41b0c88c317d801896e4fc2fcb9960e4"
-    },
-    {
-      "label": "✈️ 비짓 재팬 웹",
-      "url": "https://services.digital.go.jp/ko/visit-japan-web/"
-    }
+    { "label": "❄️ 삿포로 여행 웹앱", "url": "https://lovejourney337-ux.github.io/Sapporo/" },
+    { "label": "📖 노션 성경", "url": "https://www.notion.so/41b0c88c317d801896e4fc2fcb9960e4" },
+    { "label": "✈️ 비짓 재팬 웹", "url": "https://services.digital.go.jp/ko/visit-japan-web/" }
   ]
 }
